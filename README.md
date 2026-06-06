@@ -2,9 +2,13 @@
 
 # James Brady / CryptoJym
 
-I build AI operating systems for practical work: agent infrastructure, MCP tooling, visibility systems, and proof loops that turn strategy into shipped workflows.
+I build AI operating systems for practical work: agent teams, MCP tooling, visibility engines, and proof loops that turn strategy into shipped workflows.
+
+The honest version: I am an operator and systems architect. I take messy opportunity, ambiguous markets, scattered tools, and half-visible signals, then turn them into systems people can actually use.
 
 My work sits where marketing, automation, software, and decision systems meet. The through-line is simple: make complex systems legible, make AI useful inside real operations, and prove what changed.
+
+CryptoJym is the public edge of that work: founder energy, agent infrastructure, AI visibility, creative media, and proof-first execution. The point is not to look technical for its own sake. The point is to build systems that help businesses move faster, become easier to find, and stay honest about what is working.
 
 ## What I Build
 
@@ -13,6 +17,12 @@ My work sits where marketing, automation, software, and decision systems meet. T
 - AI visibility, SEO/GEO, content distribution, and proof-reporting systems.
 - CRM, scheduling, publishing, and client-delivery automation.
 - Experimental human/AI interfaces, including cognition and EEG/BCI tooling.
+
+## What I Want the World to See
+
+I care about useful intelligence. Not demos. Not vague automation. Useful intelligence: systems that help a human see what is true, choose the next move, and ship with evidence.
+
+The range may look unusual from the outside: AI search, client growth systems, content engines, CRM automation, agent infrastructure, podcast/media distribution, cognition work, and business operations. To me, it is one pattern. Build the operating system around the work, then make the work measurable enough to trust.
 
 ## Current Focus
 
@@ -34,7 +44,7 @@ My work sits where marketing, automation, software, and decision systems meet. T
 ## How I Work
 
 - Proof over claims.
-- Systems over one-off outputs.
+- Systems over one-off wins.
 - Human operators plus agent teams.
 - Fast execution with audit trails.
 - Strategy that becomes software, content, distribution, and measurement.
