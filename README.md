@@ -10,6 +10,19 @@ My work sits where marketing, automation, software, and decision systems meet. T
 
 CryptoJym is the public edge of that work: founder energy, agent infrastructure, AI visibility, creative media, and proof-first execution. The point is not to look technical for its own sake. The point is to build systems that help businesses move faster, become easier to find, and stay honest about what is working.
 
+## Running AI agents on nine Macs
+
+On the day we hit 102 parallel agents at Utlyze, one pull request made it to a production branch. Two days later we merged 78. [Here's what broke between the agents and the code](https://www.jamesbrady.org/work/agent-fleet).
+
+Try [the six-message queue](https://www.utlyze.com/notes/agent-queue#queue-replay). Release message 02, then 01. The count stays the same. The next job changes.
+
+| What I wanted to check | Where you can check it |
+| --- | --- |
+| Can a free worker take this job? | [Replay all 512 states in Python](https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/data/2026-12-26-agent-queue) |
+| Can another agent pick up the work on a different Mac? | [BORG](https://github.com/h3ro-dev/borg) |
+| What did one coding session cost? | [Plimsoll and the $48.46 session](https://github.com/CryptoJym/plimsoll#readme) |
+| What if the server saves a booking but the reply gets lost? | [User Lab](https://github.com/h3ro-dev/user-lab) · [Reproduce the double save](https://www.utlyze.com/notes/user-lab-browser-tests) |
+
 ## What I Build
 
 - Agent operating systems, orchestration patterns, and operator workflows.
