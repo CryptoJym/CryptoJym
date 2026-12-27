@@ -20,8 +20,11 @@ Try [the six-message queue](https://www.utlyze.com/notes/agent-queue#queue-repla
 | --- | --- |
 | Can a free worker take this job? | [Replay all 512 states in Python](https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/data/2026-12-26-agent-queue) |
 | Can another agent pick up the work on a different Mac? | [BORG](https://github.com/h3ro-dev/borg) |
+| Which useful notes did our better filter throw away? | [Try five decisions](https://huggingface.co/spaces/Cryptojim/which-note) · [Recount all 84](https://huggingface.co/datasets/Cryptojim/agent-memory-decisions) |
 | What did one coding session cost? | [Plimsoll and the $48.46 session](https://github.com/CryptoJym/plimsoll#readme) |
 | What if the server saves a booking but the reply gets lost? | [User Lab](https://github.com/h3ro-dev/user-lab) · [Reproduce the double save](https://www.utlyze.com/notes/user-lab-browser-tests) |
+
+Want to run one of these with a group? [Try the exercises or watch the builds](https://www.jamesbrady.org/work#talks).
 
 ## What I Build
 
