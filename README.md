@@ -10,6 +10,12 @@ My work sits where marketing, automation, software, and decision systems meet. T
 
 CryptoJym is the public edge of that work: founder energy, agent infrastructure, AI visibility, creative media, and proof-first execution. The point is not to look technical for its own sake. The point is to build systems that help businesses move faster, become easier to find, and stay honest about what is working.
 
+## I’d start with one decision
+
+Two filters read the same 84 notes. The better one got 19 more decisions right and still threw away four useful notes the other one kept. If you can review 20 rejections, [which ones do you pick?](https://github.com/h3ro-dev/utlyze-labs-notes/tree/main/playbooks/review-budget)
+
+I put together [21 exercises from projects and classes](https://www.jamesbrady.org/fieldwork?utm_source=github&utm_campaign=fieldwork&utm_content=profile) and [27 from our work at Utlyze](https://www.utlyze.com/labs/fieldwork?utm_source=github&utm_campaign=fieldwork&utm_content=profile). Each starts with a decision you can try for yourself.
+
 ## Running AI agents on nine Macs
 
 On the day we hit 102 parallel agents at Utlyze, one pull request made it to a production branch. Two days later we merged 78. [Here's what broke between the agents and the code](https://www.jamesbrady.org/work/agent-fleet).
